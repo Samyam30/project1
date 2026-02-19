@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+
+# Virtual environments
+venv/
+.env/
+tea_leaf_env/
+myenv/
+
+# Jupyter
+project1.ipynb
+Untitled.ipynb
+Untitled1.ipynb
+.ipynb_checkpoints/
+
+# Datasets
+teaLeafBDnoAB_healthymodified/
+data/
+dataset/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+
+# Model outputs
+tea_models_kfold/
+*.pth
+*.pt
+*.ckpt
+
+# Logs & results
+*.log
+*.csv
+results/
+outputs/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Path / secrets
+path.txt
+paths.txt
+*.env
+
